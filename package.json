@@ -1,0 +1,16 @@
+{
+  "name": "gsd-mine",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "gsd-mine": "./bin/install.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates",
+    "README.md",
+    "LICENSE"
+  ]
+}
+
